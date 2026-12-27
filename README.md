@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Hady Amasha, Junior Software Engineer. Python backends, Flutter apps, and the tests behind them." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <img src="assets/profile-banner-light.svg" alt="Hady Amasha, Junior Software Engineer. Python backends, Flutter apps, and the tests behind them." width="100%">
 </picture>
 
 <img src="https://img.shields.io/badge/Software%20Engineering-Junior-6d28d9?style=flat" alt="Software Engineering: Junior">
