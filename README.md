@@ -8,7 +8,7 @@
 <img src="assets/badges/software-engineering-junior.svg" alt="Software Engineering: Junior">
 <img src="assets/badges/backend-python.svg" alt="Backend: Python">
 <img src="assets/badges/mobile-flutter.svg" alt="Mobile: Flutter">
-<img src="assets/badges/open-to-full-time-roles.svg" alt="Open to: Full-time roles">
+<img src="assets/badges/open-to-junior-roles.svg" alt="Open to: Junior roles">
 <img src="assets/badges/location-israel.svg" alt="Location: Israel">
 
 <a href="https://hady-amasha-portfolio.vercel.app/"><img src="assets/badges/portfolio-explore.svg" alt="Portfolio: Explore"></a>
@@ -19,7 +19,7 @@
 
 ## About
 
-I'm a junior software engineer finishing my B.Sc. studies in January 2027 and applying for full-time junior roles.<br>
+I'm a junior software engineer finishing my B.Sc. studies in January 2027 and applying for junior roles.<br>
 I build Python backends on relational databases and Flutter apps that talk to APIs.
 
 | | |
@@ -27,7 +27,8 @@ I build Python backends on relational databases and Flutter apps that talk to AP
 | **Education** | B.Sc. Software Engineering, Kinneret Academic College (studies end January 2027) |
 | **Focus** | Backend features, relational data, API testing |
 | **Also interested in** | Cybersecurity and mobile development |
-| **Open to** | Full-time junior roles in software engineering and backend development |
+| **Open to** | Junior roles in software engineering, backend development and cybersecurity |
+| **Availability** | National Service from February 2027 to January 2028. Available to work alongside it, and full-time from February 2028 |
 
 ---
 
