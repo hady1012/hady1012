@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/Software%20Engineering-Junior-6d28d9?style=flat" alt="Software Engineering: Junior">
 <img src="https://img.shields.io/badge/Backend-Python-7c3aed?style=flat&logo=python&logoColor=white" alt="Backend: Python">
 <img src="https://img.shields.io/badge/Mobile-Flutter-4f46e5?style=flat&logo=flutter&logoColor=white" alt="Mobile: Flutter">
-<img src="https://img.shields.io/badge/B.Sc.-2027-2563eb?style=flat" alt="B.Sc.: 2027">
+<img src="https://img.shields.io/badge/Open%20to-Full--time%20roles-2563eb?style=flat" alt="Open to: Full-time roles">
 <img src="https://img.shields.io/badge/Location-Israel-312e81?style=flat" alt="Location: Israel">
 
 <a href="https://hady-amasha-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6d28d9?style=for-the-badge" alt="Portfolio: Explore"></a>
@@ -19,15 +19,15 @@
 
 ## About
 
-I'm a fourth-year Software Engineering student at Kinneret Academic College.<br>
+I'm a junior software engineer finishing my B.Sc. studies in January 2027 and applying for full-time junior roles.<br>
 I build Python backends on relational databases and Flutter apps that talk to APIs.
 
 | | |
 |---|---|
-| **Education** | B.Sc. Software Engineering, Kinneret Academic College, graduating 2027 |
+| **Education** | B.Sc. Software Engineering, Kinneret Academic College (studies end January 2027) |
 | **Focus** | Backend features, relational data, API testing |
 | **Also interested in** | Cybersecurity and mobile development |
-| **Open to** | Junior software engineering roles |
+| **Open to** | Full-time junior roles in software engineering and backend development |
 
 ---
 
