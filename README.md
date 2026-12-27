@@ -1,57 +1,78 @@
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Hady Amasha, Junior Software Engineer. Python backends, Flutter apps, and the tests behind them." width="100%">
 </picture>
 
-I'm a fourth-year B.Sc. Software Engineering student at Kinneret Academic College, graduating in 2027. I build Python backends on relational databases and Flutter apps that talk to APIs.
+<img src="https://img.shields.io/badge/Software%20Engineering-Junior-6d28d9?style=flat" alt="Software Engineering: Junior">
+<img src="https://img.shields.io/badge/Backend-Python-7c3aed?style=flat&logo=python&logoColor=white" alt="Backend: Python">
+<img src="https://img.shields.io/badge/Mobile-Flutter-4f46e5?style=flat&logo=flutter&logoColor=white" alt="Mobile: Flutter">
+<img src="https://img.shields.io/badge/B.Sc.-2027-2563eb?style=flat" alt="B.Sc.: 2027">
+<img src="https://img.shields.io/badge/Location-Israel-312e81?style=flat" alt="Location: Israel">
 
-**I'm looking for a junior software engineering role**, ideally one where I work on backend features and the tests that verify them.
+<a href="https://hady-amasha-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6d28d9?style=for-the-badge" alt="Portfolio: Explore"></a>
+<a href="https://www.linkedin.com/in/hadyamashaswe"><img src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge" alt="LinkedIn: Connect"></a>
+<a href="mailto:hadyamashaswe@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: Contact"></a>
 
-[Portfolio](https://hady-amasha-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hadyamashaswe) · [Email](mailto:hadyamashaswe@gmail.com)
+---
 
-## Featured projects
+## About
 
-### [Golan Pick](https://github.com/hady1012/appointment-app)
+I'm a fourth-year Software Engineering student at Kinneret Academic College.<br>
+I build Python backends on relational databases and Flutter apps that talk to APIs.
 
-A web app for finding local businesses and booking appointments.
+| | |
+|---|---|
+| **Education** | B.Sc. Software Engineering, Kinneret Academic College, graduating 2027 |
+| **Focus** | Backend features, relational data, API testing |
+| **Also interested in** | Cybersecurity and mobile development |
+| **Open to** | Junior software engineering roles |
 
-- Moved the database integration from SQL Server to PostgreSQL
-- Strengthened server-side booking validation, including rejecting times that have already passed
+---
 
-`Python` `Flask` `PostgreSQL` `JavaScript`
+## Tech Stack
 
-### [PastVoy](https://github.com/hady1012/pastvoy)
+### Languages
 
-An offline Flutter app for exploring historical sites through 360° scenes and narration. Two-person course project.
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,dart,html,css" alt="Python, Java, JavaScript, TypeScript, C, Dart, HTML, CSS">
 
-- Built saved destinations, language and accessibility settings, and the destination quiz
-- Covered those features with controller and widget tests
+### Frontend &amp; Mobile
 
-`Flutter` `Dart` `GitHub Actions`
+<img src="https://skillicons.dev/icons?i=flutter,react,bootstrap" alt="Flutter, React, Bootstrap">
 
-### [Task API](https://github.com/hady1012/devops-midterm-task-api)
+### Backend &amp; Databases
 
-A task service that runs on SQLite locally and PostgreSQL in Docker Compose. Team DevOps project built on a course starter.
+<img src="https://skillicons.dev/icons?i=flask,fastapi,express,postgres,mysql,sqlite,firebase" alt="Flask, FastAPI, Express, PostgreSQL, MySQL, SQLite, Firebase">
 
-- Added [API contract tests and the first CI workflow](https://github.com/hady1012/devops-midterm-task-api/pull/1)
-- Extended the [DELETE tests](https://github.com/hady1012/devops-midterm-task-api/pull/3) to check that other tasks are left untouched
+### DevOps &amp; Tooling
 
-`FastAPI` `PostgreSQL` `Docker` `Pytest`
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux" alt="Docker, Git, GitHub, GitHub Actions, Linux">
 
-## More projects
+---
+
+## Featured Projects
+
+| Project | What I did | Built with |
+|---|---|---|
+| **[Golan Pick](https://github.com/hady1012/appointment-app)**<br>Appointment booking for local businesses | Moved the database integration from SQL Server to PostgreSQL and strengthened server-side booking validation | Flask, PostgreSQL, JavaScript |
+| **[PastVoy](https://github.com/hady1012/pastvoy)**<br>Offline historical-tourism app, two-person course project | Built saved destinations, accessibility settings and the quiz, with controller and widget tests | Flutter, Dart, GitHub Actions |
+| **[Task API](https://github.com/hady1012/devops-midterm-task-api)**<br>Team DevOps project built on a course starter | Added [API contract tests and the first CI workflow](https://github.com/hady1012/devops-midterm-task-api/pull/1), then extended the [DELETE tests](https://github.com/hady1012/devops-midterm-task-api/pull/3) | FastAPI, PostgreSQL, Docker, Pytest |
+
+### More Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [BizCard Cloud](https://github.com/hady1012/bizcard_cloud) | Creates, edits and stores business cards in the cloud | Flutter, Firestore |
-| [Notes Cloud](https://github.com/hady1012/notes_cloud) | Notes app with AI summaries; a small server keeps the API key out of the app | Flutter, Firestore, FastAPI |
-| [Post Reader](https://github.com/hady1012/post_reader) | REST client with loading, error and retry states | Flutter, REST |
+| **[BizCard Cloud](https://github.com/hady1012/bizcard_cloud)** | Creates, edits and stores business cards in the cloud | Flutter, Firestore |
+| **[Notes Cloud](https://github.com/hady1012/notes_cloud)** | Notes app with AI summaries; a small server keeps the API key out of the app | Flutter, Firestore, FastAPI |
+| **[Post Reader](https://github.com/hady1012/post_reader)** | REST client with loading, error and retry states | Flutter, REST |
 
-## Skills
+---
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python, SQL, Dart, Java, JavaScript/TypeScript, C |
-| **Backend** | Flask, FastAPI, REST APIs |
-| **Data** | PostgreSQL, SQLite, Firestore |
-| **Mobile** | Flutter |
-| **Testing and delivery** | Pytest, Flutter test, GitHub Actions, Docker, Git |
+## Connect
+
+<a href="mailto:hadyamashaswe@gmail.com"><img src="https://img.shields.io/badge/Gmail-hadyamashaswe%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: hadyamashaswe@gmail.com"></a>
+<a href="https://www.linkedin.com/in/hadyamashaswe"><img src="https://img.shields.io/badge/LinkedIn-Hady%20Amasha-4f46e5?style=for-the-badge" alt="LinkedIn: Hady Amasha"></a>
+<a href="https://github.com/hady1012"><img src="https://img.shields.io/badge/GitHub-hady1012-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: hady1012"></a>
+
+</div>
