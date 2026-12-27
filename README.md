@@ -5,15 +5,15 @@
   <img src="assets/profile-banner-light.svg" alt="Hady Amasha, Junior Software Engineer. Python backends, Flutter apps, and the tests behind them." width="100%">
 </picture>
 
-<img src="https://img.shields.io/badge/Software%20Engineering-Junior-6d28d9?style=flat" alt="Software Engineering: Junior">
-<img src="https://img.shields.io/badge/Backend-Python-7c3aed?style=flat&logo=python&logoColor=white" alt="Backend: Python">
-<img src="https://img.shields.io/badge/Mobile-Flutter-4f46e5?style=flat&logo=flutter&logoColor=white" alt="Mobile: Flutter">
-<img src="https://img.shields.io/badge/Open%20to-Full--time%20roles-2563eb?style=flat" alt="Open to: Full-time roles">
-<img src="https://img.shields.io/badge/Location-Israel-312e81?style=flat" alt="Location: Israel">
+<img src="assets/badges/software-engineering-junior.svg" alt="Software Engineering: Junior">
+<img src="assets/badges/backend-python.svg" alt="Backend: Python">
+<img src="assets/badges/mobile-flutter.svg" alt="Mobile: Flutter">
+<img src="assets/badges/open-to-full-time-roles.svg" alt="Open to: Full-time roles">
+<img src="assets/badges/location-israel.svg" alt="Location: Israel">
 
-<a href="https://hady-amasha-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6d28d9?style=for-the-badge" alt="Portfolio: Explore"></a>
-<a href="https://www.linkedin.com/in/hadyamashaswe"><img src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge" alt="LinkedIn: Connect"></a>
-<a href="mailto:hadyamashaswe@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: Contact"></a>
+<a href="https://hady-amasha-portfolio.vercel.app/"><img src="assets/badges/portfolio-explore.svg" alt="Portfolio: Explore"></a>
+<a href="https://www.linkedin.com/in/hadyamashaswe"><img src="assets/badges/linkedin-connect.svg" alt="LinkedIn: Connect"></a>
+<a href="mailto:hadyamashaswe@gmail.com"><img src="assets/badges/email-contact.svg" alt="Email: Contact"></a>
 
 ---
 
@@ -80,8 +80,8 @@ I build Python backends on relational databases and Flutter apps that talk to AP
 
 ## Connect
 
-<a href="mailto:hadyamashaswe@gmail.com"><img src="https://img.shields.io/badge/Gmail-hadyamashaswe%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: hadyamashaswe@gmail.com"></a>
-<a href="https://www.linkedin.com/in/hadyamashaswe"><img src="https://img.shields.io/badge/LinkedIn-Hady%20Amasha-4f46e5?style=for-the-badge" alt="LinkedIn: Hady Amasha"></a>
-<a href="https://github.com/hady1012"><img src="https://img.shields.io/badge/GitHub-hady1012-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: hady1012"></a>
+<a href="mailto:hadyamashaswe@gmail.com"><img src="assets/badges/gmail-hadyamashaswe-gmail-com.svg" alt="Gmail: hadyamashaswe@gmail.com"></a>
+<a href="https://www.linkedin.com/in/hadyamashaswe"><img src="assets/badges/linkedin-hady-amasha.svg" alt="LinkedIn: Hady Amasha"></a>
+<a href="https://github.com/hady1012"><img src="assets/badges/github-hady1012.svg" alt="GitHub: hady1012"></a>
 
 </div>
