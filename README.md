@@ -69,6 +69,15 @@ I build Python backends on relational databases and Flutter apps that talk to AP
 
 ---
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hady1012/hady1012/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/hady1012/hady1012/output/snake-light.svg" alt="Animated snake moving across my GitHub contribution graph" width="100%">
+</picture>
+
+---
+
 ## Connect
 
 <a href="mailto:hadyamashaswe@gmail.com"><img src="https://img.shields.io/badge/Gmail-hadyamashaswe%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: hadyamashaswe@gmail.com"></a>
